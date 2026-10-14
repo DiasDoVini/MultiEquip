@@ -1,0 +1,53 @@
+MultiEquip lets you use up to 12 items at the same time, without switching your hotbar.
+
+Every new character starts with the [c/F2C14E:MultiEquip Module]. Equip it in any accessory slot and open your inventory: a 3x4 grid appears right below it.
+- Columns: left, middle and right mouse button
+- Rows: no modifier, Ctrl, Shift and Alt
+
+Place an item in a cell, then click in the world with that combination to use it. For example: a sword on left click, a spell on right click, a bow on middle click, an axe on Ctrl + left click and a pickaxe on Shift + left click.
+
+[c/9989A5:Features]
+- Mapped items work exactly like held items: animations, mana, ammo, channeled weapons and multiplayer syncing are all handled by the game.
+- Press V to turn MultiEquip on and off (rebindable in Controls > Mod Controls).
+- Combinations with no item keep their vanilla behavior.
+- Right click still opens chests, doors and signs and talks to NPCs when you point at them.
+- Smart Cursor (Ctrl) and Auto Select (Shift) are paused only while that row has items mapped.
+- Drag the grid by its background to move it. Its position is saved per character.
+- The grid stays visible while it holds items even without the module, so nothing gets stuck.
+
+[c/9989A5:Grid buttons]
+- [c/F2C14E:Equip best]: fills the grid with the best items in your inventory, at least one of each kind, laid out like the example above.
+- [c/F2C14E:Unequip all]: sends the grid items back to your inventory.
+- Alt + click a cell to favorite it: favorited cells are kept by both buttons.
+
+[c/9989A5:MultiAmmo: the ammo belt]
+The window's [c/F2C14E:Ammo] tab holds 12 ammo stacks that feed your weapons before the inventory does.
+- Right click a belt slot to choose the ammo for its weapon type, or press G (Shift + G to go back) to cycle the weapon in hand through its ammo.
+- [c/F2C14E:Store ammo] pulls the ammo from your inventory into the belt, [c/F2C14E:Return ammo] sends it back.
+- When a stack runs out the next one takes over, and Order copies fire your chosen ammo too.
+
+Close the window with its X and reopen it with the Module button next to the inventory's ammo slots.
+
+[c/9989A5:Order Amulets]
+Each Order amulet makes the grid items of one kind fight or work together. While you use an item of that kind (from the grid or the hotbar), the other items of the same kind in the grid appear as spectral copies floating around you.
+- [c/EB6767:Sword], [c/EB8E67:Spear], [c/EBD85E:Yoyo], [c/BFD1EB:Flail] and [c/EB78B1:Whip]: the copies take turns lunging, stabbing, spinning or lashing at the enemy closest to your cursor.
+- [c/EBCE9B:Boomerang], [c/6F84EB:Magic], [c/81EB8A:Bow], [c/D0EB9B:Gun] and [c/81EBBF:Marksman]: each copy fires its own attack at your cursor, without spending mana or ammo (the ammo must still be in your inventory).
+- [c/A881EB:Summoning] and [c/D6ADEB:Sentry]: each copy summons its own minion or sentry, within your limits.
+- [c/6FE0EB:Pickaxe], [c/EBA05E:Axe] and [c/EB81EB:Hammer]: the copies gather on the block, tree or wall you are hitting, and their hits add up with yours.
+Channeled and held weapons (Last Prism, Charged Blaster Cannon, Magic Missile...) can't fire from a copy, but can still be the item you use.
+
+[c/9989A5:Crafting]
+- MultiEquip Module: 2 Wood + 2 Stone Block at a Work Bench
+- Order amulets: 1 Chain + 5 Iron/Lead Bar at an Anvil, plus a themed ingredient (a wooden weapon or tool, a gem, cobweb, gel, fallen stars, stone or wood)
+- [c/F2C14E:Order of Everything]: all 15 Order amulets at a Tinkerer's Workshop. Every Order in one accessory slot.
+
+[c/9989A5:Testing items]
+Turn on "Enable testing items" in the mod config to unlock 1-dirt recipes for:
+- Tester's Elixir: maximum life and mana
+- Tester's Grimoire and Supreme Tester's Grimoire: 12 magic weapons each
+- Tester's Crates: a full set of swords, spears, yoyos, flails, boomerangs, whips, bows, guns, marksman weapons, minion staffs, sentry staffs, pickaxes, axes or hammers
+- Tester's Ammo Crate: several arrow, bullet and rocket types for the belt
+- Tester's Crate of Everything: one of every item in the mod
+- Amulet of Infinite Mana: spells cost no mana
+
+Languages: English, Portuguese (Brazil).

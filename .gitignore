@@ -1,0 +1,6 @@
+bin/
+obj/
+*.user
+.vs/
+*.tmod
+.claude/settings.local.json

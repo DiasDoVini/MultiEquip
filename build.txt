@@ -1,0 +1,7 @@
+author = Vini
+version = 1.0.0
+displayName = MultiEquip
+homepage =
+description = Use up to 12 items at once by combining the mouse buttons with Ctrl, Shift and Alt.
+side = Both
+buildIgnore = *.csproj, *.user, *.sln, obj\*, bin\*, .vs\*, .git\*, .gitignore, *.md, Assets\*

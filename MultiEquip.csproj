@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<AssemblyName>MultiEquip</AssemblyName>
+		<RootNamespace>MultiEquip</RootNamespace>
+		<Nullable>disable</Nullable>
+	</PropertyGroup>
+
+	<!-- Path is specific to this machine's Steam install; update if tModLoader moves. -->
+	<Import Project="C:\Program Files (x86)\Steam\steamapps\common\tModLoader\tMLMod.targets" Condition="Exists('C:\Program Files (x86)\Steam\steamapps\common\tModLoader\tMLMod.targets')" />
+
+</Project>

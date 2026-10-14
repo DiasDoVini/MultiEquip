@@ -1,0 +1,418 @@
+Items: {
+	MultiEquipModule: {
+		DisplayName: MultiEquip Module
+		Tooltip:
+			'''
+			Unlocks the 12-item grid (shown while the inventory is open)
+			Combine mouse buttons with Ctrl, Shift or Alt to use the mapped item
+			Alt + click a grid slot to favorite it and keep it through the grid buttons
+			Also unlocks the ammo belt, which feeds your weapons before the inventory
+			'''
+	}
+
+	TesterElixir: {
+		DisplayName: Tester's Elixir
+		Tooltip:
+			'''
+			Raises life and mana to the game's maximum
+			Testing item, not consumed
+			'''
+	}
+
+	TesterGrimoire: {
+		DisplayName: Tester's Grimoire
+		Tooltip:
+			'''
+			Gives 12 magic weapons
+			Testing item, not consumed
+			'''
+	}
+
+	InfiniteManaAmulet: {
+		DisplayName: Amulet of Infinite Mana
+		Tooltip:
+			'''
+			Spells cost no mana and mana stays full
+			Testing item
+			'''
+	}
+
+	SupremeTesterGrimoire: {
+		DisplayName: Supreme Tester's Grimoire
+		Tooltip:
+			'''
+			Gives the 12 strongest magic weapons in the game
+			Testing item, not consumed
+			'''
+	}
+
+	TesterSwordKit: {
+		DisplayName: Tester's Sword Crate
+		Tooltip:
+			'''
+			Gives 12 swords, from copper to Star Wrath
+			Testing item, not consumed
+			'''
+	}
+
+	TesterSpearKit: {
+		DisplayName: Tester's Spear Crate
+		Tooltip:
+			'''
+			Gives 11 spears, from the Spear to the North Pole
+			Testing item, not consumed
+			'''
+	}
+
+	TesterYoyoKit: {
+		DisplayName: Tester's Yoyo Crate
+		Tooltip:
+			'''
+			Gives 12 yoyos, from the Wooden Yoyo to the Terrarian
+			Testing item, not consumed
+			'''
+	}
+
+	TesterFlailKit: {
+		DisplayName: Tester's Flail Crate
+		Tooltip:
+			'''
+			Gives 9 flails, from the Mace to the Flower Pow
+			Testing item, not consumed
+			'''
+	}
+
+	TesterBoomerangKit: {
+		DisplayName: Tester's Boomerang Crate
+		Tooltip:
+			'''
+			Gives 11 boomerangs and throwing discs
+			Testing item, not consumed
+			'''
+	}
+
+	TesterWhipKit: {
+		DisplayName: Tester's Whip Crate
+		Tooltip:
+			'''
+			Gives all 9 whips
+			Testing item, not consumed
+			'''
+	}
+
+	TesterBowKit: {
+		DisplayName: Tester's Bow Crate
+		Tooltip:
+			'''
+			Gives 12 bows and an Endless Quiver
+			Testing item, not consumed
+			'''
+	}
+
+	TesterGunKit: {
+		DisplayName: Tester's Gun Crate
+		Tooltip:
+			'''
+			Gives 12 guns and an Endless Musket Pouch
+			Testing item, not consumed
+			'''
+	}
+
+	TesterMarksmanKit: {
+		DisplayName: Tester's Marksman Crate
+		Tooltip:
+			'''
+			Gives 12 launchers, flamethrowers and dart guns, plus their ammo
+			Testing item, not consumed
+			'''
+	}
+
+	TesterSummonKit: {
+		DisplayName: Tester's Summoning Crate
+		Tooltip:
+			'''
+			Gives 12 minion staffs
+			Testing item, not consumed
+			'''
+	}
+
+	TesterSentryKit: {
+		DisplayName: Tester's Sentry Crate
+		Tooltip:
+			'''
+			Gives 5 sentry staffs
+			Testing item, not consumed
+			'''
+	}
+
+	TesterPickaxeKit: {
+		DisplayName: Tester's Pickaxe Crate
+		Tooltip:
+			'''
+			Gives 12 pickaxes, from copper to Solar Flare
+			Testing item, not consumed
+			'''
+	}
+
+	TesterAxeKit: {
+		DisplayName: Tester's Axe Crate
+		Tooltip:
+			'''
+			Gives 12 axes, from copper to Solar Flare
+			Testing item, not consumed
+			'''
+	}
+
+	TesterHammerKit: {
+		DisplayName: Tester's Hammer Crate
+		Tooltip:
+			'''
+			Gives 11 hammers, from wooden to the Chlorophyte Jackhammer
+			Testing item, not consumed
+			'''
+	}
+
+	TesterEverythingCrate: {
+		DisplayName: Tester's Crate of Everything
+		Tooltip:
+			'''
+			Gives one of every item in the mod
+			Testing item, not consumed
+			'''
+	}
+
+	TesterAmmoKit: {
+		DisplayName: Tester's Ammo Crate
+		Tooltip:
+			'''
+			Gives 999 each of 4 arrow, 5 bullet and 3 rocket types, to fill the ammo belt
+			Testing item, not consumed
+			'''
+	}
+
+	SwordOrderAmulet: {
+		DisplayName: Amulet of the Sword Order
+		Tooltip:
+			'''
+			While you swing a sword, the other swords in the MultiEquip grid float around you
+			They take turns striking the enemy closest to your cursor
+			'''
+	}
+
+	SpearOrderAmulet: {
+		DisplayName: Amulet of the Spear Order
+		Tooltip:
+			'''
+			While you thrust a spear, the other spears and shortswords in the MultiEquip grid float around you
+			They take turns stabbing the enemy closest to your cursor
+			'''
+	}
+
+	YoyoOrderAmulet: {
+		DisplayName: Amulet of the Yoyo Order
+		Tooltip:
+			'''
+			While you use a yoyo, the other yoyos in the MultiEquip grid float around you
+			They fly out and spin around the enemy closest to your cursor
+			'''
+	}
+
+	FlailOrderAmulet: {
+		DisplayName: Amulet of the Flail Order
+		Tooltip:
+			'''
+			While you swing a flail, the other flails in the MultiEquip grid float around you
+			They take turns crashing, spinning, into the enemy closest to your cursor
+			'''
+	}
+
+	BoomerangOrderAmulet: {
+		DisplayName: Amulet of the Boomerang Order
+		Tooltip:
+			'''
+			While you throw a boomerang, the other boomerangs in the MultiEquip grid float around you
+			Each one throws its own boomerang at your cursor
+			'''
+	}
+
+	WhipOrderAmulet: {
+		DisplayName: Amulet of the Whip Order
+		Tooltip:
+			'''
+			While you crack a whip, the other whips in the MultiEquip grid float around you
+			They take turns lashing the enemy closest to your cursor
+			'''
+	}
+
+	MagicOrderAmulet: {
+		DisplayName: Amulet of the Magic Order
+		Tooltip:
+			'''
+			While you cast a spell, the other magic weapons in the MultiEquip grid float around you
+			Each one casts its own spell at your cursor, free of mana
+			'''
+	}
+
+	BowOrderAmulet: {
+		DisplayName: Amulet of the Bow Order
+		Tooltip:
+			'''
+			While you shoot a bow, the other bows in the MultiEquip grid float around you
+			Each one fires at your cursor without spending arrows
+			'''
+	}
+
+	GunOrderAmulet: {
+		DisplayName: Amulet of the Gun Order
+		Tooltip:
+			'''
+			While you shoot a gun, the other guns in the MultiEquip grid float around you
+			Each one fires at your cursor without spending bullets
+			'''
+	}
+
+	MarksmanOrderAmulet: {
+		DisplayName: Amulet of the Marksman Order
+		Tooltip:
+			'''
+			While you fire a launcher, flamethrower or dart gun, the other ones in the MultiEquip grid float around you
+			Each one fires at your cursor without spending ammo
+			'''
+	}
+
+	SummonOrderAmulet: {
+		DisplayName: Amulet of the Summoning Order
+		Tooltip:
+			'''
+			While you use a minion staff, the other minion staffs in the MultiEquip grid float around you
+			Each one summons its own minion, within your minion limit
+			'''
+	}
+
+	SentryOrderAmulet: {
+		DisplayName: Amulet of the Sentry Order
+		Tooltip:
+			'''
+			While you place a sentry, the other sentry staffs in the MultiEquip grid float around you
+			Each one places its own sentry, within your sentry limit
+			'''
+	}
+
+	PickaxeOrderAmulet: {
+		DisplayName: Amulet of the Pickaxe Order
+		Tooltip:
+			'''
+			While you mine, the other pickaxes in the MultiEquip grid gather around the same block
+			Their hits add up with yours
+			'''
+	}
+
+	AxeOrderAmulet: {
+		DisplayName: Amulet of the Axe Order
+		Tooltip:
+			'''
+			While you chop, the other axes in the MultiEquip grid gather around the same tree
+			Their hits add up with yours
+			'''
+	}
+
+	HammerOrderAmulet: {
+		DisplayName: Amulet of the Hammer Order
+		Tooltip:
+			'''
+			While you hammer walls, the other hammers in the MultiEquip grid gather around the same wall
+			Their hits add up with yours
+			'''
+	}
+
+	OrderOfEverything: {
+		DisplayName: Order of Everything
+		Tooltip:
+			'''
+			Grants the effects of all fifteen Order amulets
+			Every kind of item in the MultiEquip grid joins in when you use one of its kind
+			'''
+	}
+}
+
+Projectiles.OrderCompanion.DisplayName: Order Companion
+
+Keybinds: {
+	ToggleMultiEquip.DisplayName: Toggle MultiEquip
+	CycleAmmo.DisplayName: Cycle ammo
+}
+
+Messages: {
+	Enabled: MultiEquip on
+	Disabled: MultiEquip off
+	NeedsModule: Equip the MultiEquip Module in an accessory slot to use the grid
+	ToggleHint: Toggle key: {0}
+	Unbound: unbound (set it in Controls)
+	EquippedBest: "{0} item(s) placed in the grid"
+	NothingToEquip: No usable items found in your inventory
+	UnequippedAll: "{0} item(s) returned to your inventory"
+	GridBusy: Wait for the current item use to finish
+	StoredAmmo: "{0} ammo stack(s) moved to the belt"
+	NoAmmoToStore: No ammo found in your inventory
+	ReturnedAmmo: "{0} ammo stack(s) returned to your inventory"
+	NoAmmoWeapon: This item doesn't use ammo
+	NoBeltAmmo: No ammo for this weapon in the belt
+}
+
+UI: {
+	Columns: {
+		Left: Left
+		Middle: Mid
+		Right: Right
+	}
+
+	Rows: {
+		None: -
+		Ctrl: Ctrl
+		Shift: Shift
+		Alt: Alt
+	}
+
+	Status: {
+		On: On
+		Off: Off
+		NoModule: No module
+	}
+
+	Tabs: {
+		Equipment: Items
+		Ammo: Ammo
+	}
+
+	OpenWindow: Open MultiEquip
+	CloseWindow: Close MultiEquip
+	AmmoHint:
+		'''
+		Right click: choose ammo
+		{0}: cycle, Shift + {0}: back
+		'''
+
+	Buttons: {
+		EquipBest: Equip best
+		UnequipAll: Unequip all
+		StoreAmmo: Store ammo
+		ReturnAmmo: Return ammo
+	}
+}
+
+Conditions.TestingItemsEnabled: Testing items enabled in the mod config
+
+Configs: {
+	MultiEquipConfig: {
+		DisplayName: MultiEquip
+
+		EnableTestingItems: {
+			Label: Enable testing items
+			Tooltip:
+				'''
+				Unlocks the 1-dirt recipes of the Tester's Elixir, Grimoires and Crates and the Amulet of Infinite Mana
+				Meant for trying the mod out, not for regular play
+				'''
+		}
+	}
+}

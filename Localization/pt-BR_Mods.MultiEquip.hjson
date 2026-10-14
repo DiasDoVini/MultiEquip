@@ -1,0 +1,418 @@
+Items: {
+	MultiEquipModule: {
+		DisplayName: Módulo MultiEquip
+		Tooltip:
+			'''
+			Libera a grade de 12 equipamentos (aparece com o inventário aberto)
+			Combine os botões do mouse com Ctrl, Shift ou Alt para usar o item mapeado
+			Alt + clique num espaço da grade favorita o item e o protege dos botões da grade
+			Também libera o cinto de munições, que abastece suas armas antes do inventário
+			'''
+	}
+
+	TesterElixir: {
+		DisplayName: Elixir do Testador
+		Tooltip:
+			'''
+			Leva vida e mana ao máximo do jogo
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterGrimoire: {
+		DisplayName: Grimório do Testador
+		Tooltip:
+			'''
+			Entrega 12 armas mágicas
+			Item de teste, não é consumido
+			'''
+	}
+
+	InfiniteManaAmulet: {
+		DisplayName: Amuleto da Mana Infinita
+		Tooltip:
+			'''
+			Magias não gastam mana e a mana fica sempre cheia
+			Item de teste
+			'''
+	}
+
+	SupremeTesterGrimoire: {
+		DisplayName: Grimório Supremo do Testador
+		Tooltip:
+			'''
+			Entrega as 12 armas mágicas mais fortes do jogo
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterSwordKit: {
+		DisplayName: Caixote de Espadas do Testador
+		Tooltip:
+			'''
+			Entrega 12 espadas, da de cobre à Star Wrath
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterSpearKit: {
+		DisplayName: Caixote de Lanças do Testador
+		Tooltip:
+			'''
+			Entrega 11 lanças, da Spear à North Pole
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterYoyoKit: {
+		DisplayName: Caixote de Ioiôs do Testador
+		Tooltip:
+			'''
+			Entrega 12 ioiôs, do de madeira ao Terrarian
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterFlailKit: {
+		DisplayName: Caixote de Manguais do Testador
+		Tooltip:
+			'''
+			Entrega 9 manguais, da Mace à Flower Pow
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterBoomerangKit: {
+		DisplayName: Caixote de Bumerangues do Testador
+		Tooltip:
+			'''
+			Entrega 11 bumerangues e discos de arremesso
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterWhipKit: {
+		DisplayName: Caixote de Chicotes do Testador
+		Tooltip:
+			'''
+			Entrega os 9 chicotes do jogo
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterBowKit: {
+		DisplayName: Caixote de Arcos do Testador
+		Tooltip:
+			'''
+			Entrega 12 arcos e uma Endless Quiver
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterGunKit: {
+		DisplayName: Caixote de Armas de Fogo do Testador
+		Tooltip:
+			'''
+			Entrega 12 armas de fogo e uma Endless Musket Pouch
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterMarksmanKit: {
+		DisplayName: Caixote de Atirador do Testador
+		Tooltip:
+			'''
+			Entrega 12 lançadores, lança-chamas e zarabatanas, com as munições
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterSummonKit: {
+		DisplayName: Caixote de Invocação do Testador
+		Tooltip:
+			'''
+			Entrega 12 cajados de lacaio
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterSentryKit: {
+		DisplayName: Caixote de Sentinelas do Testador
+		Tooltip:
+			'''
+			Entrega 5 cajados de sentinela
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterPickaxeKit: {
+		DisplayName: Caixote de Picaretas do Testador
+		Tooltip:
+			'''
+			Entrega 12 picaretas, da de cobre à Solar Flare
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterAxeKit: {
+		DisplayName: Caixote de Machados do Testador
+		Tooltip:
+			'''
+			Entrega 12 machados, do de cobre ao Solar Flare
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterHammerKit: {
+		DisplayName: Caixote de Martelos do Testador
+		Tooltip:
+			'''
+			Entrega 11 martelos, do de madeira à Chlorophyte Jackhammer
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterEverythingCrate: {
+		DisplayName: Caixote de Tudo do Testador
+		Tooltip:
+			'''
+			Entrega um de cada item do mod
+			Item de teste, não é consumido
+			'''
+	}
+
+	TesterAmmoKit: {
+		DisplayName: Caixote de Munições do Testador
+		Tooltip:
+			'''
+			Entrega 999 de cada um de 4 tipos de flecha, 5 de bala e 3 de foguete, para encher o cinto
+			Item de teste, não é consumido
+			'''
+	}
+
+	SwordOrderAmulet: {
+		DisplayName: Amuleto da Ordem da Espada
+		Tooltip:
+			'''
+			Enquanto você golpeia com uma espada, as outras espadas da grade MultiEquip flutuam ao seu redor
+			Elas se revezam atacando o inimigo mais próximo do cursor
+			'''
+	}
+
+	SpearOrderAmulet: {
+		DisplayName: Amuleto da Ordem da Lança
+		Tooltip:
+			'''
+			Enquanto você estoca com uma lança, as outras lanças e espadas curtas da grade MultiEquip flutuam ao seu redor
+			Elas se revezam perfurando o inimigo mais próximo do cursor
+			'''
+	}
+
+	YoyoOrderAmulet: {
+		DisplayName: Amuleto da Ordem do Ioiô
+		Tooltip:
+			'''
+			Enquanto você usa um ioiô, os outros ioiôs da grade MultiEquip flutuam ao seu redor
+			Eles voam e giram em volta do inimigo mais próximo do cursor
+			'''
+	}
+
+	FlailOrderAmulet: {
+		DisplayName: Amuleto da Ordem do Mangual
+		Tooltip:
+			'''
+			Enquanto você gira um mangual, os outros manguais da grade MultiEquip flutuam ao seu redor
+			Eles se revezam girando contra o inimigo mais próximo do cursor
+			'''
+	}
+
+	BoomerangOrderAmulet: {
+		DisplayName: Amuleto da Ordem do Bumerangue
+		Tooltip:
+			'''
+			Enquanto você arremessa um bumerangue, os outros bumerangues da grade MultiEquip flutuam ao seu redor
+			Cada um arremessa o próprio bumerangue no cursor
+			'''
+	}
+
+	WhipOrderAmulet: {
+		DisplayName: Amuleto da Ordem do Chicote
+		Tooltip:
+			'''
+			Enquanto você estala um chicote, os outros chicotes da grade MultiEquip flutuam ao seu redor
+			Eles se revezam chicoteando o inimigo mais próximo do cursor
+			'''
+	}
+
+	MagicOrderAmulet: {
+		DisplayName: Amuleto da Ordem da Magia
+		Tooltip:
+			'''
+			Enquanto você lança magias, as outras armas mágicas da grade MultiEquip flutuam ao seu redor
+			Cada uma lança a própria magia no cursor, sem gastar mana
+			'''
+	}
+
+	BowOrderAmulet: {
+		DisplayName: Amuleto da Ordem do Arco
+		Tooltip:
+			'''
+			Enquanto você atira com um arco, os outros arcos da grade MultiEquip flutuam ao seu redor
+			Cada um dispara no cursor sem gastar flechas
+			'''
+	}
+
+	GunOrderAmulet: {
+		DisplayName: Amuleto da Ordem das Armas de Fogo
+		Tooltip:
+			'''
+			Enquanto você atira com uma arma de fogo, as outras armas de fogo da grade MultiEquip flutuam ao seu redor
+			Cada uma dispara no cursor sem gastar balas
+			'''
+	}
+
+	MarksmanOrderAmulet: {
+		DisplayName: Amuleto da Ordem do Atirador
+		Tooltip:
+			'''
+			Enquanto você usa um lançador, lança-chamas ou zarabatana, os outros da grade MultiEquip flutuam ao seu redor
+			Cada um dispara no cursor sem gastar munição
+			'''
+	}
+
+	SummonOrderAmulet: {
+		DisplayName: Amuleto da Ordem da Invocação
+		Tooltip:
+			'''
+			Enquanto você usa um cajado de lacaio, os outros cajados de lacaio da grade MultiEquip flutuam ao seu redor
+			Cada um invoca o próprio lacaio, dentro do seu limite de lacaios
+			'''
+	}
+
+	SentryOrderAmulet: {
+		DisplayName: Amuleto da Ordem da Sentinela
+		Tooltip:
+			'''
+			Enquanto você posiciona uma sentinela, os outros cajados de sentinela da grade MultiEquip flutuam ao seu redor
+			Cada um posiciona a própria sentinela, dentro do seu limite de sentinelas
+			'''
+	}
+
+	PickaxeOrderAmulet: {
+		DisplayName: Amuleto da Ordem da Picareta
+		Tooltip:
+			'''
+			Enquanto você minera, as outras picaretas da grade MultiEquip se juntam no mesmo bloco
+			Os golpes delas somam com os seus
+			'''
+	}
+
+	AxeOrderAmulet: {
+		DisplayName: Amuleto da Ordem do Machado
+		Tooltip:
+			'''
+			Enquanto você corta, os outros machados da grade MultiEquip se juntam na mesma árvore
+			Os golpes deles somam com os seus
+			'''
+	}
+
+	HammerOrderAmulet: {
+		DisplayName: Amuleto da Ordem do Martelo
+		Tooltip:
+			'''
+			Enquanto você martela paredes, os outros martelos da grade MultiEquip se juntam na mesma parede
+			Os golpes deles somam com os seus
+			'''
+	}
+
+	OrderOfEverything: {
+		DisplayName: Ordem de Tudo
+		Tooltip:
+			'''
+			Concede os efeitos dos quinze amuletos de Ordem
+			Todo tipo de item da grade MultiEquip participa quando você usa um do mesmo tipo
+			'''
+	}
+}
+
+Projectiles.OrderCompanion.DisplayName: Companheiro da Ordem
+
+Keybinds: {
+	ToggleMultiEquip.DisplayName: Ligar/desligar MultiEquip
+	CycleAmmo.DisplayName: Girar munição
+}
+
+Messages: {
+	Enabled: MultiEquip ligado
+	Disabled: MultiEquip desligado
+	NeedsModule: Equipe o Módulo MultiEquip em um slot de acessório para usar a grade
+	ToggleHint: Tecla para ligar/desligar: {0}
+	Unbound: sem tecla (defina em Controles)
+	EquippedBest: "{0} item(ns) colocado(s) na grade"
+	NothingToEquip: Nenhum item utilizável encontrado no inventário
+	UnequippedAll: "{0} item(ns) devolvido(s) ao inventário"
+	GridBusy: Espere o uso do item atual terminar
+	StoredAmmo: "{0} pilha(s) de munição guardada(s) no cinto"
+	NoAmmoToStore: Nenhuma munição encontrada no inventário
+	ReturnedAmmo: "{0} pilha(s) de munição devolvida(s) ao inventário"
+	NoAmmoWeapon: Este item não usa munição
+	NoBeltAmmo: Nenhuma munição para esta arma no cinto
+}
+
+UI: {
+	Columns: {
+		Left: Esq
+		Middle: Meio
+		Right: Dir
+	}
+
+	Rows: {
+		None: -
+		Ctrl: Ctrl
+		Shift: Shift
+		Alt: Alt
+	}
+
+	Status: {
+		On: Ligado
+		Off: Desligado
+		NoModule: Sem módulo
+	}
+
+	Tabs: {
+		Equipment: Itens
+		Ammo: Munições
+	}
+
+	OpenWindow: Abrir MultiEquip
+	CloseWindow: Fechar MultiEquip
+	AmmoHint:
+		'''
+		Clique direito: escolher
+		{0}: girar, Shift + {0}: voltar
+		'''
+
+	Buttons: {
+		EquipBest: Equipar melhores
+		UnequipAll: Desequipar tudo
+		StoreAmmo: Guardar munições
+		ReturnAmmo: Devolver munições
+	}
+}
+
+Conditions.TestingItemsEnabled: Itens de teste ativados na configuração do mod
+
+Configs: {
+	MultiEquipConfig: {
+		DisplayName: MultiEquip
+
+		EnableTestingItems: {
+			Label: Ativar itens de teste
+			Tooltip:
+				'''
+				Libera as receitas de 1 terra do Elixir, dos Grimórios e Caixotes do Testador e do Amuleto da Mana Infinita
+				Feito para experimentar o mod, não para o jogo normal
+				'''
+		}
+	}
+}
