@@ -1,4 +1,4 @@
-param([string]$AssetDir, [string]$OutItem, [string]$OutIcon, [string]$OutPreview, [int]$Size = 24, [int]$ClipMargin = 1)
+param([Parameter(Mandatory=$true)][string]$AssetDir, [string]$OutItem, [string]$OutIcon, [string]$OutPreview, [int]$Size = 24, [int]$ClipMargin = 1)
 Add-Type -AssemblyName System.Drawing
 
 # Note: PowerShell variable names are case-insensitive, so no $C/$c style pairs here.

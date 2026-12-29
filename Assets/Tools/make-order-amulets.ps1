@@ -1,4 +1,4 @@
-param([string]$AssetDir, [string]$OutDir, [string]$OutPreview)
+param([Parameter(Mandatory=$true)][string]$AssetDir, [string]$OutDir, [string]$OutPreview)
 Add-Type -AssemblyName System.Drawing
 
 # Builds the Order amulet sprites: the Cross Necklace chain recolored to the MultiEquip gold,
