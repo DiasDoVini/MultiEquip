@@ -1,4 +1,4 @@
-author = Vini
+author = DiasDoVini
 version = 1.0.0
 displayName = MultiEquip
 homepage =
